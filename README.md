@@ -17,7 +17,7 @@ supports UTF8 text and JSON formats. It can be used with Redscript and CET.
 ## Installation
 1. Install requirements:
   - [RED4ext] v1.31.0+
-  - [RedData] v0.16.0+ (only required for JSON data)
+  - [RedData] v0.11.0+ (only required for JSON data)
 2. Extract the [latest archive] into the Cyberpunk 2077 directory.
 
 ## API wrapper
@@ -347,8 +347,7 @@ let data = file.ReadAsBase64();
 ```
 
 > [!NOTE]
-> This feature was introduced in `v0.13.0`. This version was not released on
-> NexusMod on purpose. It might be published later with a future update.
+> This feature was introduced in `v0.13.0`.
 
 ### Read JSON
 ```swift
