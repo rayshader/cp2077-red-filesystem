@@ -70,7 +70,7 @@ public class FileTest extends BaseTest {
     let pass = this.ExpectBool("ReadAsLines size", ArraySize(actual) == ArraySize(expect), true);
 
     if !pass {
-      LogChannel(n"Error", "ReadAsLines /!\\ Abort /!\\");
+      FTLogError("ReadAsLines /!\\ Abort /!\\");
       return;
     }
     let match = true;
@@ -105,7 +105,7 @@ public class FileTest extends BaseTest {
     let status = this.m_storage.Exists(path);
 
     if !Equals(status, FileSystemStatus.False) {
-      LogChannel(n"Error", s"WriteText file already present /!\\ Abort /!\\");
+      FTLogError(s"WriteText file already present /!\\ Abort /!\\");
       return;
     }
     let file = this.m_storage.GetFile(path);
@@ -143,7 +143,7 @@ public class FileTest extends BaseTest {
     let status = this.m_storage.Exists(path);
 
     if !Equals(status, FileSystemStatus.False) {
-      LogChannel(n"Error", s"WriteLines file already present /!\\ Abort /!\\");
+      FTLogError(s"WriteLines file already present /!\\ Abort /!\\");
       return;
     }
     let file = this.m_storage.GetFile(path);
@@ -186,7 +186,7 @@ public class FileTest extends BaseTest {
     let status = this.m_storage.Exists(path);
 
     if !Equals(status, FileSystemStatus.False) {
-      LogChannel(n"Error", s"WriteJson(Minified) file already present /!\\ Abort /!\\");
+      FTLogError(s"WriteJson(Minified) file already present /!\\ Abort /!\\");
       return;
     }
     let file = this.m_storage.GetFile(path);
@@ -239,7 +239,7 @@ public class FileTest extends BaseTest {
     let status = this.m_storage.Exists(path);
 
     if !Equals(status, FileSystemStatus.False) {
-      LogChannel(n"Error", s"WriteJson(Pretty) file already present /!\\ Abort /!\\");
+      FTLogError(s"WriteJson(Pretty) file already present /!\\ Abort /!\\");
       return;
     }
     let file = this.m_storage.GetFile(path);
